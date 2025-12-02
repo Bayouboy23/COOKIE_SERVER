@@ -1,0 +1,16 @@
+export const AvatarImages: Record<string, any> = {
+  avatar_confused: require("./avatar_confused.png"),
+  avatar_crying: require("./avatar_crying.png"),
+  avatar_curious: require("./avatar_curious.png"),
+  avatar_error: require("./avatar_error.png"),
+  avatar_happy: require("./avatar_happy.png"),
+  avatar_laughing: require("./avatar_laughing.png"),
+  avatar_offline: require("./avatar_offline.png"),
+  avatar_overwhelmed: require("./avatar_overwhelmed.png"),
+  avatar_personalitymode: require("./avatar_personalitymode.png"),
+  avatar_playful: require("./avatar_playful.png"),
+  avatar_shocked: require("./avatar_shocked.png"),
+  avatar_sleeping: require("./avatar_sleeping.png"),
+  avatar_stressed: require("./avatar_stressed.png"),
+  avatar_supportive: require("./avatar_supportive.png"),
+};

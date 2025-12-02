@@ -1,0 +1,128 @@
+app/src
+├── assets
+│   ├── images
+│   │   ├── android-icon-background.png
+│   │   ├── android-icon-foreground.png
+│   │   ├── android-icon-monochrome.png
+│   │   ├── avatars
+│   │   │   ├── avatar_angry.png
+│   │   │   ├── avatar_crying.png
+│   │   │   ├── avatar_excited.png
+│   │   │   ├── avatar_happy.png
+│   │   │   ├── avatar_neutral.png
+│   │   │   ├── avatar_sad.png
+│   │   │   ├── avatar_shocked.png
+│   │   │   ├── avatar_thinking.png
+│   │   │   ├── avatar_unamused.png
+│   │   │   ├── expression_chill.png
+│   │   │   └── expression_thinking.png
+│   │   ├── favicon.png
+│   │   ├── icon.png
+│   │   ├── partial-react-logo.png
+│   │   ├── react-logo.png
+│   │   ├── react-logo@2x.png
+│   │   ├── react-logo@3x.png
+│   │   └── splash-icon.png
+│   └── sounds
+│       ├── ascend_tone.mp3
+│       ├── calm_hum.mp3
+│       ├── focus_hum.mp3
+│       ├── hud_click.mp3
+│       ├── motivated_pulse.mp3
+│       ├── orb_touch.mp3
+│       ├── overwhelm_low_rumble.mp3
+│       ├── recover_soft.mp3
+│       ├── stress_signal.mp3
+│       └── thinking_ripple.mp3
+├── cloud
+│   └── api.ts
+├── hooks
+│   ├── components
+│   │   ├── avatar
+│   │   │   ├── AvatarEmotion.tsx
+│   │   │   ├── ExpressionPicker.tsx
+│   │   │   ├── GlowSelector.tsx
+│   │   │   └── HairSelector.tsx
+│   │   ├── constants
+│   │   │   ├── engine
+│   │   │   │   ├── accountContext.tsx
+│   │   │   │   ├── behaviorEngine.ts
+│   │   │   │   ├── emotionalController.ts
+│   │   │   │   ├── emotions.ts
+│   │   │   │   ├── memoryEngine.ts
+│   │   │   │   ├── memorySchema.ts
+│   │   │   │   ├── observationEngine.ts
+│   │   │   │   ├── personalityEngine.ts
+│   │   │   │   ├── settingsEngine.ts
+│   │   │   │   ├── soundEngine.ts
+│   │   │   │   ├── vaultEngine.ts
+│   │   │   │   ├── verision.ts
+│   │   │   │   └── voiceProfiles.ts
+│   │   │   └── theme.ts
+│   │   ├── EmotionalHUD.tsx
+│   │   ├── home
+│   │   │   ├── NeuralVeins.tsx
+│   │   │   ├── StatusCard.tsx
+│   │   │   └── VoiceConsole.tsx
+│   │   ├── LightingArcs.tsx
+│   │   ├── overlay
+│   │   │   ├── OSBlur.tsx
+│   │   │   └── SuggestionOverlay.tsx
+│   │   ├── personality
+│   │   │   ├── MoodRing.tsx
+│   │   │   └── PersonalityCard.tsx
+│   │   ├── quantum
+│   │   │   ├── EyeLens.tsx
+│   │   │   ├── FieldDial.tsx
+│   │   │   ├── LightingArc.tsx
+│   │   │   ├── Membrane.tsx
+│   │   │   ├── MemoryAura.tsx
+│   │   │   ├── NeuralVeins.tsx
+│   │   │   ├── PlasmaHalo.tsx
+│   │   │   ├── QuantumField.tsx
+│   │   │   ├── ShadowMind.tsx
+│   │   │   ├── ThinkingRipple.tsx
+│   │   │   └── ThoughtRipples.tsx
+│   │   ├── sound
+│   │   │   ├── FrequencyEQ.tsx
+│   │   │   └── SoundOrb.tsx
+│   │   ├── upload
+│   │   │   └── FIleUploader.tsx
+│   │   └── voice
+│   │       └── VoiceWaveform.tsx
+│   ├── use-color-scheme.ts
+│   ├── use-theme-color.ts
+│   ├── useArcs.ts
+│   ├── useBreathing.ts
+│   ├── useEmotion.ts
+│   ├── useEmotionSync.ts
+│   ├── useHalo.ts
+│   ├── useHaptics.ts
+│   ├── useOrbFeedback.ts
+│   ├── useRealtimeVoice.ts
+│   ├── useRipple.ts
+│   ├── useSoundEngine.ts
+│   ├── useVoiceAI.ts
+│   ├── useVoiceMeter.ts
+│   ├── VoiceResonance.tsx
+│   └── WhisperLayer.tsx
+├── navigation
+│   └── AppNavigator.tsx
+├── security
+│   ├── biometrics.ts
+│   ├── encryption.ts
+│   └── moderation.ts
+└── ui
+    ├── EmotionalHUD.tsx
+    └── screens
+        ├── AvatarBuilder.tsx
+        ├── Chat.tsx
+        ├── Login.tsx
+        ├── PersonalitySelect.tsx
+        ├── QuantumLab.tsx
+        ├── SettingsOS.tsx
+        ├── SoundEngineControl.tsx
+        ├── SystemHome.tsx
+        └── Vault.tsx
+
+22 directories, 104 files
